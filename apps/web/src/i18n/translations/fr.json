@@ -22915,5 +22915,17 @@
   "826346d0d6895dd7": "Ajouter la machine",
   "60886391b6fa0380": "La clé de cette demande ne correspond pas. Refusez-la.",
   "53d86c6c1d6bd54c": "Ajoutez-la uniquement si la machine affiche ce code.",
-  "ed5a32eddd489a9d": "En attente de la connexion de la machine"
+  "ed5a32eddd489a9d": "En attente de la connexion de la machine",
+  "34bb5bc6948a02bf": [
+    "Impossible de charger l’activité de la ",
+    [
+      "term",
+      "select",
+      {
+        "cr": "demande de modification",
+        "mr": "merge request",
+        "other": "pull request"
+      }
+    ]
+  ]
 }

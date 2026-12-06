@@ -24441,5 +24441,17 @@
   "826346d0d6895dd7": "Dodaj komputer",
   "60886391b6fa0380": "Klucz tego żądania się nie zgadza. Odrzuć je.",
   "53d86c6c1d6bd54c": "Dodaj go tylko wtedy, gdy komputer pokazuje ten kod.",
-  "ed5a32eddd489a9d": "Oczekiwanie na połączenie komputera"
+  "ed5a32eddd489a9d": "Oczekiwanie na połączenie komputera",
+  "34bb5bc6948a02bf": [
+    "Nie udało się wczytać aktywności ",
+    [
+      "term",
+      "select",
+      {
+        "cr": "zgłoszenia zmian",
+        "mr": "merge requesta",
+        "other": "pull requesta"
+      }
+    ]
+  ]
 }

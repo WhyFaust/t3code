@@ -22513,5 +22513,18 @@
   "826346d0d6895dd7": "Add machine",
   "60886391b6fa0380": "This request's key does not match. Reject it.",
   "53d86c6c1d6bd54c": "Add it only if the machine shows this code.",
-  "ed5a32eddd489a9d": "Waiting for the machine to connect"
+  "ed5a32eddd489a9d": "Waiting for the machine to connect",
+  "34bb5bc6948a02bf": [
+    "Could not load ",
+    [
+      "term",
+      "select",
+      {
+        "cr": "change request",
+        "mr": "merge request",
+        "other": "pull request"
+      }
+    ],
+    " activity"
+  ]
 }

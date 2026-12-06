@@ -22804,5 +22804,17 @@
   "826346d0d6895dd7": "Añadir equipo",
   "60886391b6fa0380": "La clave de esta solicitud no coincide. Recházala.",
   "53d86c6c1d6bd54c": "Añádelo solo si el equipo muestra este código.",
-  "ed5a32eddd489a9d": "Esperando a que el equipo se conecte"
+  "ed5a32eddd489a9d": "Esperando a que el equipo se conecte",
+  "34bb5bc6948a02bf": [
+    "No se pudo cargar la actividad de la ",
+    [
+      "term",
+      "select",
+      {
+        "cr": "solicitud de cambios",
+        "mr": "merge request",
+        "other": "pull request"
+      }
+    ]
+  ]
 }

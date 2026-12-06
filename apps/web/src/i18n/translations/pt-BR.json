@@ -22820,5 +22820,17 @@
   "826346d0d6895dd7": "Adicionar máquina",
   "60886391b6fa0380": "A chave desta solicitação não corresponde. Rejeite-a.",
   "53d86c6c1d6bd54c": "Adicione-a apenas se a máquina mostrar este código.",
-  "ed5a32eddd489a9d": "Aguardando a máquina se conectar"
+  "ed5a32eddd489a9d": "Aguardando a máquina se conectar",
+  "34bb5bc6948a02bf": [
+    "Não foi possível carregar a atividade ",
+    [
+      "term",
+      "select",
+      {
+        "cr": "da solicitação de alteração",
+        "mr": "do merge request",
+        "other": "do pull request"
+      }
+    ]
+  ]
 }
